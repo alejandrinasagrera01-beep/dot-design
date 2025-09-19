@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dot Design — Luxury Interiors & Custom Furniture</title>
+  <meta name="description" content="Dot Design. European elegance • Miami modernism • Latin heritage. Luxury interiors, custom furniture, staging, outdoor concepts. By appointment only." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f4f1;       /* warm beige */
+      --ink:#222222;      /* near black */
+      --muted:#6f6b65;    /* warm grey */
+      --olive:#7f8762;    /* olive accent */
+      --card:#ffffffcc;   /* soft white */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:auto;padding:28px}
+
+    /* Header */
+    header{position:sticky;top:0;background:linear-gradient(180deg,var(--bg),rgba(246,244,241,0.92));backdrop-filter:saturate(150%) blur(6px);border-bottom:1px solid #e8e2da66}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .dot{width:12px;height:12px;border-radius:50%;background:var(--olive)}
+    .title{font-family:"Playfair Display", serif;font-weight:500;letter-spacing:0.4px}
+    .nav a{opacity:.8}
+    .nav a:hover{opacity:1}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:72px 28px 36px}
+    .kicker{letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-size:12px}
+    h1{font-family:"Playfair Display", serif;font-weight:500;line-height:1.05;margin:.35em 0 .48em;font-size:clamp(38px,6vw,68px)}
+    .lede{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:52ch}
+    .cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:999px;border:1px solid #cfc7be;background:#fff;transition:.2s}
+    .btn:hover{transform:translateY(-1px)}
+
+    .hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+    .hero-media::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 600px at 70% 10%,#ffffff 0%, transparent 60%),linear-gradient(160deg,#ece7df 0%, #e3ded6 35%, #d9d3ca 100%)}
+    .hero-media::after{content:"";position:absolute;inset:auto 20% 0 0;height:50%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.08));}
+    .caption{position:absolute;bottom:14px;left:16px;font-size:12px;color:#4a4844;}
+
+    /* Sections */
+    section{padding:56px 28px;border-top:1px solid #e8e2da66;background:transparent}
+    h2{font-family:"Playfair Display", serif;font-weight:500;margin:0 0 8px;font-size:clamp(26px,4.5vw,40px)}
+    p{line-height:1.7}
+
+    /* Grid cards */
+    .grid{display:grid;gap:22px}
+    @media (min-width:820px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid #e8e2da66;border-radius:20px;padding:20px;min-height:170px}
+    .card h3{margin:2px 0 8px;font-size:18px}
+    .muted{color:var(--muted)}
+
+    /* Footer */
+    footer{padding:48px 28px;color:var(--muted);border-top:1px solid #e8e2da66}
+    .footgrid{display:grid;gap:16px}
+    @media (min-width:720px){.footgrid{grid-template-columns:1fr 1fr}}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <strong class="title">dot design</strong>
+      </div>
+      <nav class="small">
+        <a href="#work">Work</a>&nbsp;&nbsp;·&nbsp;
+        <a href="#services">Services</a>&nbsp;&nbsp;·&nbsp;
+        <a href="#about">About</a>&nbsp;&nbsp;·&nbsp;
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <div class="kicker">Luxury Interiors & Custom Furniture</div>
+        <h1>Where heritage meets luxury —
+          crafted into timeless spaces.</h1>
+        <p class="lede">European elegance • Miami modernism • Latin heritage. We design bespoke interiors, custom furniture, and outdoor concepts with a Mediterranean minimalist approach. By appointment only.</p>
+        <div class="cta">
+          <a class="btn" href="#work">View our work</a>
+          <a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <!-- Placeholder hero "render" block. Replace with a real image when ready. -->
+        <div class="caption">Concept render · Curved stairway · Microcement & warm woods</div>
+      </div>
+    </section>
+
+    <section id="work" class="container">
+      <h2>Selected Work</h2>
+      <p class="muted">Sketch → Render → Plan. A narrative of refinement from concept to final piece.</p>
+      <div class="grid" style="margin-top:18px">
+        <article class="card">
+          <h3>Interiors & Staging</h3>
+          <p class="small">Penthouses and apartments designed with quiet elegance. Photorealistic renders and curated styling to elevate value.</p>
+        </article>
+        <article class="card">
+          <h3>Nudo y Cáscara — Objects</h3>
+          <p class="small">Limited bespoke furniture: consoles, tables, and armchairs that merge organic forms with Mediterranean minimalism.</p>
+        </article>
+        <article class="card">
+          <h3>Outdoor & Garden Concepts</h3>
+          <p class="small">Mediterranean patios, soft landscaping, and poolside living crafted for Miami light.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Services</h2>
+      <div class="grid" style="margin-top:18px">
+        <div class="card"><h3>Luxury Interiors</h3><p class="small">Residential, hospitality, and developer show units. Discreet, timeless, tailored.</p></div>
+        <div class="card"><h3>Custom Furniture & Closets</h3><p class="small">Bespoke pieces and millwork, produced with Miami artisan partners.</p></div>
+        <div class="card"><h3>Art Integration</h3><p class="small">Curated art and objects to complete the narrative of each space.</p></div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <h2>About</h2>
+      <p>Dot Design is a Miami-based studio rooted in European elegance and Mediterranean minimalism. We craft interiors that feel curated, not decorated — every detail intentional, every piece part of a story.</p>
+      <p class="muted small">We work on a limited number of projects each year. By appointment only.</p>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <p class="small">Miami, Florida · By appointment only</p>
+      <p class="small">Email: <a href="mailto:hello@dotdesign.miami">hello@dotdesign.miami</a></p>
+      <p class="small">Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener">@dotdesign.miami</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footgrid small">
+      <div>© <span id="y"></span> Dot Design. All rights reserved.</div>
+      <div style="text-align:right">Every project begins with a dot.</div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
